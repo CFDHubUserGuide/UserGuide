@@ -35,11 +35,10 @@ Follow the three points for the installation:
 Procedure:
 
 1. Connect to the `VPN portal <https://www.ict.polimi.it/network/vpn/?lang=en>`_
-
 2. The "*Portal Address*" is:
 
    a. gp-deng-saml.vpn.polimi.it (Energy Department)
-   a. gp-dmec-saml.vpn.polimi.it (Mechanical Engineering Department)
+   b. gp-dmec-saml.vpn.polimi.it (Mechanical Engineering Department)
 
 
 HOW TO ACCESS CALIMERO
