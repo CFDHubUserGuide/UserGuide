@@ -33,14 +33,19 @@ Follow the three points for the installation:
 - Connection to Polimi network
 
 Procedure:
+
 1. Connect to the `VPN portal <https://www.ict.polimi.it/network/vpn/?lang=en>`_
-2. The "*Portal Address*" is: gp-deng-saml.vpn.polimi.it (Energy Department)
+
+2. The "*Portal Address*" is:
+
+   a. gp-deng-saml.vpn.polimi.it (Energy Department)
+   a. gp-dmec-saml.vpn.polimi.it (Mechanical Engineering Department)
 
 
 HOW TO ACCESS CALIMERO
 -----------------
 
-After following the instructions on how to install the vpn of the department of energy, do the following
+After following the instructions on how to install the vpn of the department, do the following
 steps:
 Open Mobaxterm and open the session tab.
 
@@ -51,7 +56,7 @@ Open Mobaxterm and open the session tab.
 Go in the SSH session setting.
 In Basic SSH settings insert as remote host ``131.175.11.133``
 Flag the specify username option and insert the first letter of your name and your surname (es for
-Mario Rossi: mrossi).
+Mario Rossi: mrossi. If you have a complex name, the first letter of the name in the mail, and the full surname: mario.rossi@mail.polimi.it).
 
 .. figure:: images/calimero_sshSettings.png
 
