@@ -175,7 +175,34 @@ This procedure is advised everytime that this script doesn't automatically disap
 Comsol
 -------------------------
 
-TBD
+The latest version of Comsol installed is Comsol 6.4.
+To load Comsol 6.4 please load the following command:
+
+::
+
+    module use /software/spack/customModules/
+    module load comsol/6.4
+
+To launch a batch process, please use:
+
+::
+
+    #!/bin.bash             # use bash as command interpreter
+    #$ -cwd                 # currentWorkingDirectory
+    #$ -N Comsoljob           # jobName
+    #$ -j y                 # merges output and errors
+    #$ -S /bin/bash         # scripting language
+    #$ -l h_rt=1:00:00      # jobDuration hh:mm:ss
+    #$ -q hub.q             # queueName
+    #$ -pe smp 2            # asking 2 processes on single node
+    ##$ -pe mpi 2           # asking 2 processes on any node
+    #________________________________________________________
+
+    # -t2 --> 2 must be equal to cpuNumber
+    comsol batch -np 2 -inputfile model.mph -outputfile out.mph -batchlog model.log
+
+    echo End Parallel Run
+
 
 
 .. _FDS:
