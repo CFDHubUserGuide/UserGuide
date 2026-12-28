@@ -189,16 +189,20 @@ To launch a batch process, please use:
 
     #!/bin.bash             # use bash as command interpreter
     #$ -cwd                 # currentWorkingDirectory
-    #$ -N Comsoljob           # jobName
+    #$ -N comsolJob         # jobName
     #$ -j y                 # merges output and errors
     #$ -S /bin/bash         # scripting language
     #$ -l h_rt=1:00:00      # jobDuration hh:mm:ss
     #$ -q hub.q             # queueName
-    #$ -pe smp 2            # asking 2 processes on single node
-    ##$ -pe mpi 2           # asking 2 processes on any node
+    #$ -pe smp 2            # cpuNumber --> asking 2 processes on single node
+    ##$ -pe mpi 2           # cpuNumber --> asking 2 processes on any node
     #________________________________________________________
 
-    # -t2 --> 2 must be equal to cpuNumber
+    module use /software/spack/customModules/
+    module load comsol/6.4
+
+    #________________________________________________________
+    # -np 2 --> 2 must be equal to cpuNumber
     comsol batch -np 2 -inputfile model.mph -outputfile out.mph -batchlog model.log
 
     echo End Parallel Run
